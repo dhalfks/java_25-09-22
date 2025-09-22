@@ -1,0 +1,26 @@
+package java_project;
+
+public class Test {
+	
+//	public static void main(String[] args){
+//        int a=5, b=10, c=15, d=30;
+//        boolean result;
+//        result = (a*3+b > d) || (c-b/a <= d);
+//        System.out.println(result);
+//        
+//    }
+}
+import java.util.Scanner;
+ class Problem{
+public static void main(String[] args){
+int inNum;
+Scanner scan= new Scanner(System.in);
+System.out.println("정수를 입력하세요.");
+inNum = scan.nextInt();
+if ( (①) == 0)
+System.out.println(inNum + "는 짝수입니다.");
+else
+System.out.println(inNum + "는 홀수입니다.");
+scan.close();
+}
+}

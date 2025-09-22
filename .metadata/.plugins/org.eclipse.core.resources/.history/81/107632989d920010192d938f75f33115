@@ -1,0 +1,11 @@
+package day16;
+
+public class AnonymousClass02 {
+
+	public static void main(String[] args) {
+		// list의 sort
+		List<Integer> list = new ArrayList<>();
+
+	}
+
+}

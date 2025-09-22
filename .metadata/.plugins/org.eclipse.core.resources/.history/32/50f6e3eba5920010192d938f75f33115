@@ -1,0 +1,12 @@
+package day16;
+
+public class Lambda02 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Map<String, Integer> map = new HashMap<>();
+
+	}
+
+}

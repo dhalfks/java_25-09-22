@@ -1,0 +1,7 @@
+package day17;
+
+public enum Company2 {
+	SK("에스케이"),
+	
+
+}

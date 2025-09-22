@@ -1,0 +1,11 @@
+package day16;
+
+public class Stream03 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int arr[] = {1,2,4,5,6,9,8,5,6,3,2,1,5,4,7,8};
+
+	}
+
+}

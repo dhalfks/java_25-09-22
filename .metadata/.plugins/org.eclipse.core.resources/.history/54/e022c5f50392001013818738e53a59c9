@@ -1,0 +1,12 @@
+package day15;
+
+public class Generics {
+
+	public static void main(String[] args) {
+		// 제니릭(Generics) : 데이터 타입을 나중에 확정하는 기법
+		/* 클래스나 메서드를 생성할 때 어떤 데이터가 들어올지 확신이 없다면...
+		 * */
+
+	}
+
+}

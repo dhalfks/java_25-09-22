@@ -1,0 +1,11 @@
+package day17;
+
+public class File03 {
+
+	public static void main(String[] args) {
+		// 파일 읽기
+		// 보조 스트림 사용 BufferedReader (FileReader)
+
+	}
+
+}

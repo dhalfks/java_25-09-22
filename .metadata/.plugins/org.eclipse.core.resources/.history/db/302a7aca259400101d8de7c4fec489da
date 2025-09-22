@@ -1,0 +1,12 @@
+package day17;
+
+public class Enum01 {
+
+	public static void main(String[] args) {
+		// enum (열거형)
+		/* 
+		 * */
+
+	}
+
+}

@@ -1,0 +1,13 @@
+package day17;
+
+public class File04 {
+
+	public static void main(String[] args) {
+		// D:\web_0826_omr\memo
+		
+		String fileName = "D:\\web_0826_omr\\memo";
+		// 파일이름 (경로 + 파일명 + 확장자)
+
+	}
+
+}

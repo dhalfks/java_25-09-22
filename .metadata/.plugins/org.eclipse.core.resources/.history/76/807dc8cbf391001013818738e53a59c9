@@ -1,0 +1,32 @@
+package examStudent;
+
+import studentManager.Subject;
+
+public class Student {
+	//학번(stdNum), 이름, 나이, 전화번호, 주소, 수강과목
+	private String stdNum;
+	private String stdName;
+	private int stdAge;
+	private String stdPhone;
+	private String stdAddress;
+	// 각자 본인이 신청한 수강목록
+	private List<Subject> subList = new ArrayList<>();
+	
+	
+	//생성자
+	public Student() {}
+
+	public Student(String stdNum, String stdName, int stdAge, String stdPhone, String stdAddress) {
+		this.stdNum = stdNum;
+		this.stdName = stdName;
+		this.stdAge = stdAge;
+		this.stdPhone = stdPhone;
+		this.stdAddress = stdAddress;
+	}
+
+	public Student(String stdNum) {
+		this.stdNum = stdNum;
+	}
+	
+
+}

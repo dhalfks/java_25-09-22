@@ -1,0 +1,14 @@
+package day17;
+
+enum Category{
+	// 상품 카테고리
+}
+
+public class EnumEx01 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,6 @@
+package bank2;
+
+public class Bank {
+	
+	private String bankName;
+}

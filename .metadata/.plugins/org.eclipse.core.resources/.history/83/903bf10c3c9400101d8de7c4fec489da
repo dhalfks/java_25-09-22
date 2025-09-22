@@ -1,0 +1,13 @@
+package day17;
+
+public class File03 {
+
+	public static void main(String[] args) {
+		// 파일 읽기
+		// 보조 스트림 사용 BufferedReader (FileReader)
+		// 라인 단위로 읽기 가능.
+		// 더 이상 읽을 라인이 없으면 (null) 그만일기.
+
+	}
+
+}
